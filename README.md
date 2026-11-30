@@ -53,21 +53,22 @@ The main theorem is `Pebbling.lemke_square_le_94` in `lean/proj/LemkeSquare/All9
 
 ## Citation
 
-A DOI will be added after the Zenodo deposit. Until then, please cite the repository and the preprint:
+Cite this work as:
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24687849.svg)](https://doi.org/10.5281/zenodo.24687849)
+
+Nobles, L. H. (2026). The pebbling number of the Lemke square is at most 94. Zenodo. https://doi.org/10.5281/zenodo.24687849
 
 ```bibtex
 @misc{nobles2026lemke,
   author = {Nobles, Landon Hugh},
   title  = {The pebbling number of the {Lemke} square is at most 94},
   year   = {2026},
-  url    = {https://github.com/landonhugh/lemke-square-pebbling},
-  note   = {Preprint. DOI to be added.}
+  doi    = {10.5281/zenodo.24687849},
+  url    = {https://doi.org/10.5281/zenodo.24687849},
+  note   = {Concept DOI (all versions). Version v1.0 is 10.5281/zenodo.24687850.}
 }
 ```
-
-<!-- DOI badge: replace ZENODO_DOI_TBD after the Zenodo deposit
-[![DOI](https://zenodo.org/badge/DOI/ZENODO_DOI_TBD.svg)](https://doi.org/ZENODO_DOI_TBD)
--->
 
 ## Acknowledgments
 
