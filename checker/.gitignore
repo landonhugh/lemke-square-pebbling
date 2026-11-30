@@ -1,0 +1,4 @@
+lean/proj/out/
+lean/proj/.lake/
+*.olean
+lean/proj/LemkeSquare/R94_*

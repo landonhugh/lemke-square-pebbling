@@ -1,0 +1,37 @@
+{
+  "title": "The pebbling number of the Lemke square is at most 94",
+  "description": "We prove that the pebbling number of the Cartesian square of the eight-vertex Lemke graph satisfies π(L□L) ≤ 94, improving the bound π(L□L) ≤ 96 of Flocco, Pulaj, and Yerger (Discrete Applied Mathematics 347 (2024), 155–174; arXiv:2312.12618). The proof is a branch-and-bound certificate that has been checked by the Lean 4 kernel (theorem Pebbling.lemke_square_le_94, no sorry and no native_decide) and independently rechecked by a Rust verifier using exact integer arithmetic. Graham's conjecture would require π(L□L) ≤ 64.\n\nThis record includes the paper (PDF and source), the Lean 4 proofs, the certificates, and the Rust checker source. The text, Lean proofs, and certificates are licensed under CC-BY-4.0. The Rust checker is licensed under the MIT License.",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "creators": [
+    {
+      "name": "Nobles, Landon Hugh",
+      "affiliation": "Independent researcher",
+      "orcid": "0009-0001-4884-2499"
+    }
+  ],
+  "keywords": [
+    "graph pebbling",
+    "Graham's conjecture",
+    "Lemke graph",
+    "Weight Function Lemma",
+    "formal verification",
+    "Lean",
+    "machine-checked proof"
+  ],
+  "license": "cc-by-4.0",
+  "related_identifiers": [
+    {
+      "identifier": "10.1016/j.dam.2023.12.022",
+      "relation": "cites",
+      "scheme": "doi",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.48550/arXiv.2312.12618",
+      "relation": "cites",
+      "scheme": "doi",
+      "resource_type": "publication-article"
+    }
+  ]
+}

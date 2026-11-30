@@ -1,0 +1,19 @@
+[package]
+name = "pebbling-rs"
+version = "1.1.0"
+edition = "2021"
+description = "Exact graph-pebbling solvability, certificate checking, and a branch-and-bound verifier for the Lemke square"
+publish = false
+
+# Standalone crate; zero dependencies.
+[workspace]
+
+[dependencies]
+
+[[bin]]
+name = "pebbling"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false

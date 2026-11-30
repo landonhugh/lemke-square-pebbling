@@ -1,0 +1,11 @@
+lemke-square-le-94
+
+lemke-square-le-94.pdf     compiled paper (4 pages)
+paper/                     LaTeX source, bibliography, markdown review copy, PDF
+.zenodo.json               Zenodo metadata for a future GitHub-release deposit
+LICENSE-CC-BY-4.0          paper, Lean proofs, certificates
+LICENSE-MIT                Rust checker
+lean/                      Lean 4.33.1 development (theorem Pebbling.lemke_square_le_94)
+certs/                     Weight Function Lemma certificates
+certs-bnb/                 branch-and-bound certificates, including LxL_root_0_0_T94.txt.gz
+checker/                   Rust crate pebbling-rs (MIT), including bnb-verify
